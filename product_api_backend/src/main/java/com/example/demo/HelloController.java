@@ -6,6 +6,10 @@ import org.springframework.web.servlet.view.RedirectView;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 
+/**
+ * Ocean Professional note:
+ * Friendly helper endpoints for quick health and docs navigation.
+ */
 @RestController
 @Tag(name = "Hello Controller", description = "Basic endpoints for productapibackend")
 public class HelloController {
@@ -33,4 +37,4 @@ public class HelloController {
     public String info() {
         return "Spring Boot Application: productapibackend";
     }
-} 
+}

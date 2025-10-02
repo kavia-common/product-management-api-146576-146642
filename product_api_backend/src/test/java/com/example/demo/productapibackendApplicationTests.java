@@ -8,6 +8,7 @@ class productapibackendApplicationTests {
 
 	@Test
 	void contextLoads() {
+		// Ocean Professional: Verifies the application boots serenely.
 	}
 
 }
